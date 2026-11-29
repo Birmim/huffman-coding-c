@@ -5,6 +5,8 @@
 // Define o no
 // Ele contem qual o byte e a quantidade de bytes
 // E tambem o endereço do proximo no
+// Esse no é o mesmo usado ao construir a arvore
+// Por isso contem esqueda e direita
 typedef struct node
 {
     unsigned char byte_val;
